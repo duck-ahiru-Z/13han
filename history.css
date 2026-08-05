@@ -1,4 +1,4 @@
-@charset "UTF-8";
+﻿@charset "UTF-8";
 
 /* --------------------
 History
@@ -12,7 +12,7 @@ History
     line-height: 1.5;
     color: #333;
     text-align: center;
-    margin: 100px clamp(75px, 3vw, 150px);
+    margin: 50px 5%;
     padding: 30px;
     border: 2px solid #000;
     border-radius: 8px;
@@ -20,7 +20,7 @@ History
 }
 
 .imgtext {
-    padding: clamp(75px, 7vw, 100px);
+    padding: 10% 5%;
 }
 
 .heading-decoration {
@@ -47,7 +47,7 @@ History
 }
 
 .imgtext-container>.text {
-    min-width: 17em;
+    min-width: 0;
     flex: 1;
 }
 
@@ -57,7 +57,7 @@ History
     text-align: justify;
 }
 
-/* 画像 */
+/* 逕ｻ蜒・*/
 
 .img {
     flex: 1;
@@ -73,7 +73,7 @@ History
     object-fit: cover;
 }
 
-/* 年表 */
+/* 蟷ｴ陦ｨ */
 
 .history-table {
     width: 100%;
@@ -120,7 +120,7 @@ History
     background: #fff6c8;
 }
 
-/* スクロール機能 */
+/* 繧ｹ繧ｯ繝ｭ繝ｼ繝ｫ讖溯・ */
 .history-table a {
     pointer-events: auto;
 }
@@ -129,7 +129,7 @@ html {
     scroll-behavior: smooth;
 }
 
-/* 補足 */
+/* 陬懆ｶｳ */
 
 .history-note {
     margin-top: 30px;

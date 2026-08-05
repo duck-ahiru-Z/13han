@@ -1,4 +1,4 @@
-@charset "UTF-8";
+﻿@charset "UTF-8";
 
 .imgtext-text {
     font-family: "BIZ UDPGothic", sans-serif;
@@ -10,7 +10,7 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    margin:100px clamp(75px, 3vw, 150px);
+    margin: 50px 5%;
     border: 2px solid #000 ;
     border-radius: 8px;
     background-color: #fefcb48a;
@@ -23,7 +23,7 @@ img {
     height: auto;
 }
 .imgtext{
-    padding: clamp(75px, 7vw, 100px);
+    padding: 10% 5%;
 }
 
 .heading-decoration {
@@ -50,7 +50,7 @@ img {
 }
 
 .imgtext-container >.text {
-    min-width:17em;
+    min-width: 0;
     flex:1;
 }
 
