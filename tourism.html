@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tourism</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="style_common.css">
+        <link rel="stylesheet" href="tourism.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="header">
+            <div class="header-container w-container">
+                <div class="site">
+                    <a href="index.html">
+                    <img src="Logo.png" alt="Logo" class="logo"
+                    width="150" height="80">
+                    </a>
+                </div>
+                <button class="navbtn"
+                OnClick="document.querySelector('html').classList.toggle('open')">
+                    <i class="fas fa-bars"></i>
+                    <i class="fas fa-times icon-close" ></i>
+                    <span class="sr-only">MENU</span>
+                    </button>
+            </div>
+            <nav class="door-nav">
+                <div class="door door-left"></div>
+                <div class="door door-right"></div>
+                <nav class="nav-content">
+                    <ul>
+                        <li><a href="index.html">ホーム</a></li>
+                        <li><a href="history.html">南海電鉄の歴史</a></li>
+                        <li><a href="tips.html">利用者の豆知識</a></li>
+                        <li><a href="tourism.html">グルメと観光</a></li>
+                    </ul>
+                </nav>
+            </nav>
+        </header>
+        <main>
+            <section class="imgtext">
+                    <div class="imgtext-text">
+                        <h1>観光スポット</h1>
+                        <p>南海電鉄沿線のおすすめ観光スポットを紹介します。</p>
+                    </div>
+                <div class="imgtext-container w-container">
+                    <div class="text">
+                        <h2 class="heading-decoration">岸和田城</h2>
+                        <p>岸和田城が駅から見える。そのため、駅から近い。
+                            城周辺は少し和を感じる雰囲気が漂う。有名な大阪城や京都のお寺に比べて、穴場と言える。
+                            ただすぐ横に岸和田高校があるので、
+                            平日は静かに行くことが望ましい。</p>
+                    </div>
+                    <figure class="img">
+                        <a href="https://maps.app.goo.gl/QUcBx7GMbzpcr5GY6" target="_blank">
+                            <img src="kishiwada-castle.jpg" alt="岸和田城の画像" width="960" height="640">
+                        </a>
+                    </figure>
+                </div>
+                <div class="imgtext-container reverse w-container">
+                    <div class="text">
+                        <h2 class="heading-decoration">学文路駅</h2>
+                        <p>これで「かむろ」と読むちょっと難読な駅
+                        ここは駅のすぐ横に桜が植えられており、周りののどかな雰囲気を相まってキレイな景色を楽しめる。
+                        また、駅の近くにある学文路天満宮には学問の神様でお馴染み、菅原道真公が祀られているため、
+                        萩原天神以上に合格祈願で多くの人が受験生や学生が集まる。</p>
+                    </div>
+                    <figure class="img">
+                        <a href="https://maps.app.goo.gl/6fquwvykkNmZ4rnn8"
+                        target="_blank">
+                            <img src="kamuro.jpg" alt="学文路駅の画像" width="1200" height="600">
+                        </a>
+                    </figure>
+                </div>
+                <div class="imgtext-text">
+                        <h1>グルメ情報</h1>
+                        <p>沿線の美味しいグルメ情報をお届けします。</p>
+                </div>
+                <div class="imgtext-container w-container">
+                    <div class="text">
+                        <h2 class="heading-decoration">極楽橋</h2>
+                        <p>世界遺産である高野山の最寄り。南海沿線で観光地として最も広く知られている。高野山へはこの駅からケーブルカーで移動。また、極楽橋駅まで急行や各停を乗り継いでもいいが、おおよそ1時間に1本走る指定席車の特急こうやや観光特急のGRAN天空を使うと快適に行くことができる。
+                            特にGRAN天空は食堂車もあり、地元食材の料理を堪能できる。GRAN天空は他の指定席特急に比べて高額だが、乗る価値は大いにある。</p>
+                    </div>
+                    <figure class="img">
+                        <a href="https://maps.app.goo.gl/zagXAcz9boB4pWcu5"
+                        target="_blank">
+                            <img src="food.png" alt="gran天空食堂車の料理" width="960" height="300">
+                        </a>
+                    </figure>
+                </div>
+            </section>
+        </main>
+    <footer class="footer">
+        <div class="footer-container w-container">
+
+            <div class="footer-site">
+                <a href="index.html">
+                    <img src="Logo.png" alt="Logo"
+                    width="150" height="80">
+                </a>
+            </div>
+
+            <ul class="footer-sns">
+                <li><i class="fab fa-twitter"></i></li>
+                <li><i class="fab fa-facebook-f"></i></li>
+                <li><i class="fab fa-instagram"></i></li>
+            </ul>
+
+            <ul class="footer-menu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="history.html">歴史</a></li>
+                <li><a href="tips.html">豆知識</a></li>
+                <li><a href="tourism.html">観光・グルメ</a></li>
+            </ul>
+
+            <p>&copy; 2026 南海情報局</p>
+
+        </div>
+    </footer>
+    </body>
+</html>

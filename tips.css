@@ -1,0 +1,67 @@
+@charset "UTF-8";
+
+.imgtext-text {
+    font-family: "BIZ UDPGothic", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #333;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin:100px clamp(75px, 3vw, 150px);
+    border: 2px solid #000 ;
+    border-radius: 8px;
+    background-color: #fefcb48a;
+
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.imgtext{
+    padding: clamp(75px, 7vw, 100px);
+}
+
+.heading-decoration {
+    font-size: clamp(30px, 3vw, 40px);
+    position: relative;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.heading-decoration::after {
+    display: block;
+    content: "";
+    width: 160px;
+    height: 4px;
+    border-top:solid 1px #343203;
+    margin-top: 0.6em;
+}
+
+.imgtext-container {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(45px, 6vw, 80px);
+    margin-bottom: 100px;
+}
+
+.imgtext-container >.text {
+    min-width:17em;
+    flex:1;
+}
+
+
+@media (min-width: 768px) {
+    .imgtext-container {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .imgtext-container.reverse{
+    flex-direction: row-reverse;
+}
+}

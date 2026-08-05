@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>南海情報局</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="style_common.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="header">
+            <div class="header-container w-container">
+                <div class="site">
+                    <a href="index.html">
+                    <img src="Logo.png" alt="Logo" class="logo"
+                    width="150" height="80">
+                    </a>
+                </div>
+                <button class="navbtn"
+                OnClick="document.querySelector('html').classList.toggle('open')">
+                    <i class="fas fa-bars"></i>
+                    <i class="fas fa-times icon-close" ></i>
+                    <span class="sr-only">MENU</span>
+                    </button>
+            </div>
+            <nav class="door-nav">
+                <div class="door door-left"></div>
+                <div class="door door-right"></div>
+                <nav class="nav-content">
+                    <ul>
+                        <li><a href="index.html">ホーム</a></li>
+                        <li><a href="history.html">南海電鉄の歴史</a></li>
+                        <li><a href="tips.html">利用者の豆知識</a></li>
+                        <li><a href="tourism.html">グルメと観光</a></li>
+                    </ul>
+                </nav>
+            </nav>
+        </header>
+        <main>
+        <section class="hero">
+            <div class="hero-container w-container">
+                <article class="hero-tile">
+                    <img src="humikiri1.png" alt="踏切の画像" width="200" height="600">
+                </article>
+                <article class="hero-tile">
+                    <h1 class="hero-title">南海情報局</h1>
+                    <p class="hero-description">南海電鉄の歴史や沿線の観光・グルメ情報、利用者の豆知識をまとめてお届け。</p>
+                </article>
+                <article class="hero-tile">
+                    <img src="humikiri2.png" alt="踏切の画像" width="200" height="600">
+                </article>
+            </div>
+        </section>
+        <section class="posts">
+            <div class="w-container">
+                <h2 class="section-title">記 事 一 覧</h2>
+                <div class="posts-container">
+                    <article class="post">
+                        <a href="history.html">
+                            <figure>
+                                <img src="train_history.png" alt="南海電鉄の歴史" 
+                                width="230" height="320">
+                            </figure>
+                            <h3 class="post-title">南海電鉄の歴史</h3>
+                            <p class="post-excerpt">南海電鉄の歴史について時系列順に解説します。</p>
+                        </a>
+                    </article>
+
+                    <article class="post">
+                        <a href="tips.html">
+                            <figure>
+                                <img src="train_tips.png" alt="南海電鉄の豆知識" 
+                                width="230" height="320">
+                            </figure>
+                            <h3 class="post-title">南海電鉄の豆知識</h3>
+                            <p class="post-excerpt">南海電鉄に関する豆知識を紹介します。</p>
+                        </a>
+                    </article>
+                    <article class="post">
+                        <a href="tourism.html">
+                            <figure>
+                                <img src="train_tourism.png" alt="南海電鉄沿線の観光とグルメ" 
+                                width="230" height="320">
+                            </figure>
+                            <h3 class="post-title">南海電鉄沿線の観光とグルメ</h3>
+                            <p class="post-excerpt">南海電鉄沿線の観光スポットや<br>グルメ情報を紹介します。</p>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        </main>
+    <footer class="footer">
+
+        <div class="footer-container w-container">
+
+            <div class="footer-site">
+                <a href="index.html">
+                    <img src="Logo.png" alt="Logo"
+                    width="150" height="80">
+                </a>
+            </div>
+
+            <ul class="footer-sns">
+                <li><i class="fab fa-twitter"></i></li>
+                <li><i class="fab fa-facebook-f"></i></li>
+                <li><i class="fab fa-instagram"></i></li>
+            </ul>
+
+            <ul class="footer-menu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="history.html">歴史</a></li>
+                <li><a href="tips.html">豆知識</a></li>
+                <li><a href="tourism.html">観光・グルメ</a></li>
+            </ul>
+
+            <p>&copy; 2026 南海情報局</p>
+
+        </div>
+    </footer>
+    </body>
+</html>

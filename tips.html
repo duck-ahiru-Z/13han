@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tips</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="style_common.css">
+        <link rel="stylesheet" href="tips.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="header">
+            <div class="header-container w-container">
+                <div class="site">
+                    <a href="index.html">
+                    <img src="Logo.png" alt="Logo" class="logo"
+                    width="150" height="80">
+                    </a>
+                </div>
+                <button class="navbtn"
+                OnClick="document.querySelector('html').classList.toggle('open')">
+                    <i class="fas fa-bars"></i>
+                    <i class="fas fa-times icon-close" ></i>
+                    <span class="sr-only">MENU</span>
+                    </button>
+            </div>
+            <nav class="door-nav">
+                <div class="door door-left"></div>
+                <div class="door door-right"></div>
+                <nav class="nav-content">
+                    <ul>
+                        <li><a href="index.html">ホーム</a></li>
+                        <li><a href="history.html">南海電鉄の歴史</a></li>
+                        <li><a href="tips.html">利用者の豆知識</a></li>
+                        <li><a href="tourism.html">グルメと観光</a></li>
+                    </ul>
+                </nav>
+            </nav>
+        </header>
+        <main>
+            <section class="imgtext">
+                    <div class="imgtext-text">
+                        <h1>利用者の豆知識</h1>
+                        <p>南海電鉄のお得な豆知識を紹介します。</p>
+                    </div>
+                <div class="imgtext-container w-container">
+                    <div class="text">
+                        <h2 class="heading-decoration">指定席チケットを安く買うウラ技</h2>
+                        <p>南海電車の座席指定特急は窓口や駅の券売機、車内で買うよりも、
+                        ネット上の「南海・特急チケットレスサービス」を使うほうが安くなる。例えば、特急サザンは通常大人700円、子供350円だが、
+                        チケットレスサービスを使うとそれぞれ150円安くなる。</p>
+                    </div>
+                    <figure class="img">
+                        <img src="seat.jpg" alt="指定席の画像" width="960" height="640">
+                    </figure>
+                </div>
+                <div class="imgtext-container reverse w-container">
+                    <div class="text">
+                        <h2 class="heading-decoration">女性専用車両</h2>
+                        <p>南海線では朝ラッシュ時間に空港急行、急行で女性専用車両を設定。設定時間が他社とは異なり、「天下茶屋に7:20から8:30に到着する車両」となっている。
+                        普段から利用する人は何ら気になるものではないかもしれないが、大阪メトロのように「平日の終日」設定の利用者から見るとちょっと独特。
+                        具体的に設定される車両は、到着時間から逆算する必要がある。</p>
+                    </div>
+                    <figure class="img">
+                        <img src="woman.jpg" alt="女性専用車両" width="1200" height="600">
+                    </figure>
+                </div>
+                <div class="imgtext-container w-container">
+                    <div class="text">
+                        <h2 class="heading-decoration">南海電鉄特有の運行形態</h2>
+                        <p>南海の特急サザンは座席指定車と自由席車を併結して走らせている。その比率は1:1。最近各私鉄で座席指定車両の設定が流行っているが、大体は優等種別(具体的には特急、急行など)専用車両に1〜2両設定することが多い。しかし南海では8両編成の半分、すなわち4両が指定車でもう半分が自由席車で、自由席車には各駅停車にも使う通勤電車を必ず使う。
+                        自由席車と座席指定車が編成内に混在している点は他社と同じだが、実は4両目と5両目で用途がはっきり分かれている例はあまり無い。</p>
+                    </div>
+                    <figure class="img">
+                        <img src="sazan.jpg" alt="サザンの画像" width="960" height="300">
+                    </figure>
+                </div>
+            </section>
+        </main>
+    <footer class="footer">
+        <div class="footer-container w-container">
+
+            <div class="footer-site">
+                <a href="index.html">
+                    <img src="Logo.png" alt="Logo"
+                    width="150" height="80">
+                </a>
+            </div>
+
+            <ul class="footer-sns">
+                <li><i class="fab fa-twitter"></i></li>
+                <li><i class="fab fa-facebook-f"></i></li>
+                <li><i class="fab fa-instagram"></i></li>
+            </ul>
+
+            <ul class="footer-menu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="history.html">歴史</a></li>
+                <li><a href="tips.html">豆知識</a></li>
+                <li><a href="tourism.html">観光・グルメ</a></li>
+            </ul>
+
+            <p>&copy; 2026 南海情報局</p>
+
+        </div>
+    </footer>
+    </body>
+</html>

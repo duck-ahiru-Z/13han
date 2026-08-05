@@ -1,0 +1,153 @@
+@charset "UTF-8";
+
+/* --------------------
+History
+-------------------- */
+
+.imgtext-text {
+    font-family: "BIZ UDPGothic", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #333;
+    text-align: center;
+    margin: 100px clamp(75px, 3vw, 150px);
+    padding: 30px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    background-color: #fefcb48a;
+}
+
+.imgtext {
+    padding: clamp(75px, 7vw, 100px);
+}
+
+.heading-decoration {
+    font-size: clamp(30px, 3vw, 40px);
+    position: relative;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.heading-decoration::after {
+    display: block;
+    content: "";
+    width: 160px;
+    height: 4px;
+    border-top: solid 1px #343203;
+    margin-top: 0.6em;
+}
+
+.imgtext-container {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(45px, 6vw, 80px);
+    margin-bottom: 100px;
+}
+
+.imgtext-container>.text {
+    min-width: 17em;
+    flex: 1;
+}
+
+.text p {
+    margin-top: 20px;
+    line-height: 2;
+    text-align: justify;
+}
+
+/* 画像 */
+
+.img {
+    flex: 1;
+    text-align: center;
+}
+
+.img img {
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* 年表 */
+
+.history-table {
+    width: 100%;
+    margin-top: 30px;
+    border-collapse: collapse;
+    background: #fff;
+    margin-bottom: 80px;
+}
+
+.history-table th {
+    background-color: #343203;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+
+.history-table td {
+    border: 1px solid #ccc;
+    padding: 15px;
+    line-height: 1.8;
+    vertical-align: top;
+}
+
+.history-table td a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    width: 100%;
+    height: 100%;
+}
+
+.history-table td:first-child {
+    width: 170px;
+    font-weight: bold;
+    text-align: center;
+    background: #fff9d6;
+}
+
+.history-table tbody tr:nth-child(even) {
+    background: #f8f8f8;
+}
+
+.history-table tbody tr:hover {
+    background: #fff6c8;
+}
+
+/* スクロール機能 */
+.history-table a {
+    pointer-events: auto;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 補足 */
+
+.history-note {
+    margin-top: 30px;
+    padding: 20px;
+    border-left: 5px solid #343203;
+    background: #fff9d6;
+    line-height: 1.8;
+}
+
+@media (min-width: 768px) {
+
+    .imgtext-container {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .imgtext-container.reverse {
+        flex-direction: row-reverse;
+    }
+
+}
