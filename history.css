@@ -47,7 +47,7 @@ History
 }
 
 .imgtext-container>.text {
-    min-width: 0;
+    min-width: 17em;
     flex: 1;
 }
 
